@@ -38,6 +38,8 @@ The default optimizer for `SSPOR` is `QR`, which uses QR pivoting to select sens
 There are two methods used for reconstruction: `Unregularized Reconstruction`, which uses the Moore-Penrose Pseudoinverse method, and `Regularized Reconstruction`, that uses a maximal likelihood reconstructor that requires a prior and noise.
 The `Reconstruction Comparison <./reconstruction_comparison.ipynb>`__ notebook compares these two methods using the `TPGR` optimizer. It also shows a comparison between `TPGR` and `QR` optimizers using both of the reconstruction methods.
 
+`Field and Flux <./field_and_flux.ipynb>`__ compares QR placement with choosing two sensors to estimate a local flux on a five-site chain.
+
 .. toctree::
   :hidden:
   :maxdepth: 1
@@ -47,6 +49,7 @@ The `Reconstruction Comparison <./reconstruction_comparison.ipynb>`__ notebook c
   cost_constrained_qr
   two_point_greedy
   reconstruction_comparison
+  field_and_flux
 
 Basis
 -----
